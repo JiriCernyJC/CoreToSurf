@@ -39,7 +39,7 @@ UNITS = ("abs", "rel", "iso")
 # Default cutoffs per unit: (core, boundary).
 # Absolute values follow Rosetta's LayerSelector SASA mode.
 DEFAULT_CUTOFFS = {"abs": (20.0, 40.0), "rel": (20.0, 50.0),
-                   "iso": (20.0, 50.0)}
+                   "iso": (10.0, 18.0)}
 
 # Upper bound of an atom's probe-extended radius (vdW + 1.4 Å probe), used to
 # keep isolated residues far enough apart not to see each other.
